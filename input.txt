@@ -1,0 +1,10 @@
+Cricket Football Cricket
+Hockey Tennis Football
+Badminton Cricket
+Volleyball Football Tennis
+Kabaddi Hockey Cricket
+Tennis Kabaddi Kabaddi
+Football Cricket Hockey
+Cricket Volleyball Football
+Badminton Tennis Hockey
+Cricket Cricket Football
