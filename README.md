@@ -34,6 +34,7 @@ The Mapper reads each sport from the input file and converts it into an intermed
 ### partitioner.py
 
 The Partitioner distributes the intermediate key-value pairs using the hash function.
+This ensures that all identical sports are processed by the same reducer.
 
 ### reducer.py
 
