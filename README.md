@@ -1,6 +1,6 @@
-# 🏆 MapReduce Engine using Python - Sports Data Analysis
+# MapReduce Engine using Python - Sports Data Analysis
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the implementation of a simple **MapReduce Engine** using Python. The input dataset contains different sports names, and the MapReduce process counts the occurrence of each sport using the Mapper, Partitioner, and Reducer stages.
 
@@ -8,13 +8,13 @@ The project simulates the basic working of the Hadoop MapReduce framework on a s
 
 ---
 
-## 🎯 Objective
+## Objective
 
 The objective of this project is to understand the MapReduce programming model by processing sports data through different stages and generating the frequency of each sport.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3.x
 - File Handling
@@ -24,7 +24,7 @@ The objective of this project is to understand the MapReduce programming model b
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 MapReduce/
@@ -37,9 +37,9 @@ MapReduce/
 
 ---
 
-## 📄 File Description
+## File Description
 
-### 📌 main.py
+### main.py
 
 Acts as the controller of the project.
 
@@ -54,7 +54,7 @@ Responsibilities:
 
 ---
 
-### 📌 mapper.py
+### mapper.py
 
 The Mapper reads each sport from the input file and converts it into an intermediate key-value pair.
 
@@ -74,7 +74,7 @@ Output
 
 ---
 
-### 📌 partitioner.py
+### partitioner.py
 
 The Partitioner distributes the intermediate key-value pairs using the hash function.
 
@@ -86,7 +86,7 @@ This ensures that all identical sports are processed by the same reducer.
 
 ---
 
-### 📌 reducer.py
+### reducer.py
 
 The Reducer groups identical sports together and calculates their total count.
 
@@ -106,7 +106,7 @@ Cricket 3
 
 ---
 
-### 📌 input.txt
+### input.txt
 
 Contains sports names used as input for the MapReduce process.
 
@@ -120,7 +120,7 @@ Kabaddi Cricket
 
 ---
 
-## ▶️ Execution Steps
+## Execution Steps
 
 1. Open the project in Visual Studio Code.
 
@@ -139,7 +139,7 @@ python main.py
 
 ---
 
-## 📊 Sample Output
+## Sample Output
 
 ```
 ----- Final Output -----
@@ -155,7 +155,7 @@ Volleyball 2
 
 ---
 
-## 🔄 MapReduce Workflow
+## MapReduce Workflow
 
 ```
           input.txt
@@ -184,7 +184,7 @@ Volleyball 2
 
 ---
 
-## 📚 Concepts Used
+## Concepts Used
 
 - MapReduce
 - Mapper
@@ -197,7 +197,7 @@ Volleyball 2
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 After completing this project, we learned:
 
@@ -208,11 +208,3 @@ After completing this project, we learned:
 - How Python can be used to simulate a MapReduce Engine.
 
 ---
-
-## 👨‍💻 Author
-
-**Walsh Jeslin**
-
-Bachelor of Computer Applications (BCA)
-
-Kamaraj College
